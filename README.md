@@ -2,6 +2,7 @@
 
 A comprehensive inventory management solution built with Next.js and Express.js for Indian material businesses. This system addresses common inventory visibility issues through real-time tracking, analytics, and automated alerts.
 
+Github link: https://github.com/Aninda12/InvManage.git
 ## Architecture
 
 - **Frontend**: Next.js with TypeScript, Tailwind CSS
