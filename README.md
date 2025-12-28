@@ -63,7 +63,7 @@ cd ..
 3. Start the development servers (both Next.js and Express):
 ```bash
 
-cp server/.env.example server/.env
+
 
 npm run dev
 ```
