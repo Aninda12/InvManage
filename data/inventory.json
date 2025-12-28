@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1766861685865",
+    "name": "HP Pavilion Laptop",
+    "sku": "#123",
+    "category": "Other",
+    "quantity": 1,
+    "minStock": 5,
+    "maxStock": 10,
+    "price": 100000,
+    "supplier": "HP",
+    "salesVelocity": 1,
+    "profitMargin": 0,
+    "damaged": 0,
+    "lastUpdated": "2025-12-27T18:54:45.865Z",
+    "status": "low_stock"
+  }
+]

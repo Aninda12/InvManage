@@ -1,0 +1,5 @@
+<svg width="174" height="30" viewBox="0 0 174 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simple InvManage logo: circle + text -->
+  <circle cx="15" cy="15" r="12" fill="#5750F1" />
+  <text x="40" y="20" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0F1724">InvManage</text>
+</svg>

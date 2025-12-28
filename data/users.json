@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1766901703891",
+    "email": "test@example.com",
+    "name": "Test User",
+    "passwordHash": "$2b$10$plOoFUVwcxyf3zCz6PDpP.KSclwpcYYeFr9ZQ0oFwKLg5MO8ayMmG"
+  },
+  {
+    "id": "1766903935859",
+    "email": "aninda12paul@gmail.com",
+    "name": "Aninda Paul",
+    "passwordHash": "$2b$10$dESEErcK5mGZhhFfWPNMYOCbFYR/9YErb4jgMLR.IKArFeATdoBf2"
+  },
+  {
+    "id": "1766904731057",
+    "email": "anindacode@gmail.com",
+    "name": "Nabo Paul",
+    "passwordHash": "$2b$10$Bg.CoyTLLQPJHXv1t7pOq.XKjq0i6mqr1Um4pZO9mHeKagpdTtIpW"
+  },
+  {
+    "id": "1766905069332",
+    "email": "hi@gmail.com",
+    "name": "hi",
+    "passwordHash": "$2b$10$sA7t41H0vWL3Qp8SA/9lGeT6RJm4mLTky4/O1oYpnM7ilivPJiQjK"
+  },
+  {
+    "id": "1766905233881",
+    "email": "gr.egorym.j.e.n.son5@gmail.com",
+    "name": "sdssfd",
+    "passwordHash": "$2b$10$ZXqsQqkJgDL9PuTo9klQxOXlwYQP2UFC9LnNVko22PAzlCPCOTghS"
+  }
+]
